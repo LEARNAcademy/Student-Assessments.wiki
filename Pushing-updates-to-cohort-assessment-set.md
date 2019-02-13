@@ -1,4 +1,4 @@
-# Updating a cohort's syllabus
+# Updating a cohort's assessment set
 
 Prior to and when a cohort is in session, all updates to a cohort's assessments should come directly from updates to this main assessments set. This requires some git config setup on your local copy of the cohort's assessments. Here are the steps.
 
